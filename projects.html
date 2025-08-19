@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Elamathi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #f3e5f5, #ede7f6);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        header h1 {
+            text-align: center;
+            color: white;
+            padding: 15px;
+            background: linear-gradient(90deg, #6a1b9a, #9c27b0);
+            border-radius: 0 0 10px 10px;
+        }
+
+        header p {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 1.1rem;
+            color: #e2dada;
+
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+            margin: 15px 0;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            font-weight: bold;
+            color: #6a1b9a;
+            padding: 10px;
+            display: block;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            color: #9c27b0;
+        }
+
+        main {
+            animation: fadeIn 1.5s ease-in-out;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .project-card h2 {
+            margin-bottom: 15px;
+            font-size: 1.6rem;
+            background: linear-gradient(90deg, #6a1b9a, #9c27b0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .project-card p {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .btn-group a {
+            display: inline-block;
+            padding: 8px 14px;
+            margin: 5px 5px 0 0;
+            border-radius: 6px;
+            color: white;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: background 0.3s ease;
+        }
+
+        .btn-project { background: #4CAF50; }
+        .btn-project:hover { background: #43a047; }
+
+        .btn-code { background: #333; }
+        .btn-code:hover { background: #000; }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            background: linear-gradient(90deg, #6a1b9a, #9c27b0);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🚀 My Projects</h1>
+        <p>Check out some of my work!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h2>🍔 Swiggy Clone</h2>
+                <p>Static food delivery website UI inspired by Swiggy using HTML and CSS. Responsive design with restaurant menus.</p>
+                <div class="btn-group">
+                    <a href="https://swiggy-clone-9826d3.netlify.app/" target="_blank" class="btn btn-project">View Project</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h2>🎬 Netflix Clone</h2>
+                <p>Netflix-style streaming interface with movie thumbnails, banners, and responsive layout using HTML & CSS.</p>
+                <div class="btn-group">
+                    <a href="https://elamathimurugesan.github.io/Responsive-Netflix-clone/" target="_blank" class="btn btn-project">View Project</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h2>🧾 Zoho Invoice</h2>
+                <p>Tax invoice form with HTML5 and JS calculations for totals, SGST, CGST, Cess, and dynamic row addition.</p>
+                <div class="btn-group">
+                    <a href="https://startling-cranachan-8c0f70.netlify.app/" target="_blank" class="btn btn-project">View Project</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h2>🛒 Jesko Tech Products</h2>
+                <p>E-commerce product listing website with HTML, CSS, and JS. Features categorization, search, image zoom, and cart functionality.</p>
+                <div class="btn-group">
+                    <a href="https://shopping-jesko-website-92a929.netlify.app/" target="_blank" class="btn btn-project">View Project</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Elamathi | Portfolio Website</p>
+    </footer>
+</body>
+</html>

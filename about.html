@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        main {
+            animation: fadeIn 1.5s ease-in-out;
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: #fff;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        section h2 {
+            color: #6a1b9a;
+            margin-bottom: 15px;
+            font-size: 1.6rem;
+        }
+
+        section p, section ul li {
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        section ul li {
+            padding: 5px 0;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        section ul li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: #6a1b9a;
+            font-weight: bold;
+        }
+
+        .highlight {
+            color: #6a1b9a;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>About Me</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>👋 Personal Background</h2>
+            <p>
+                Hello! I’m <span class="highlight">Elamathi</span>, a dedicated student with a passion for 
+                blending creativity and technology. I enjoy transforming ideas into 
+                visually stunning and functional websites, and I believe that great design 
+                tells a story. My journey in tech has been driven by curiosity, continuous learning, 
+                and a love for problem-solving.
+            </p>
+        </section>
+
+        <section>
+            <h2>🎓 Education</h2>
+            <ul>
+                <li><span class="highlight">B.Tech in Artificial Intelligence & Data Science</span> – Exploring cutting-edge AI concepts, data analytics, and machine learning.</li>
+                <li><span class="highlight">Higher Secondary Education</span> – Strong foundation in science and mathematics, fueling my passion for tech innovation.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>💡 Interests</h2>
+            <ul>
+                <li><span class="highlight">Web Development</span> – Crafting responsive, user-friendly websites from scratch.</li>
+                <li><span class="highlight">UI/UX Design</span> – Creating engaging designs that offer seamless user experiences.</li>
+                <li><span class="highlight">Data Science</span> – Turning raw data into actionable insights using analytics and visualization.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>

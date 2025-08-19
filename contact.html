@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Elamathi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #f3e5f5, #ede7f6);
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        header h1 {
+            text-align: center;
+            color: white;
+            padding: 15px;
+            background: linear-gradient(90deg, #6a1b9a, #9c27b0);
+            border-radius: 0 0 10px 10px;
+        }
+
+        header p {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 1.1rem;
+            color: #e2dada;
+
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+            margin: 15px 0;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            font-weight: bold;
+            color: #6a1b9a;
+            padding: 10px;
+            display: block;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            color: #9c27b0;
+        }
+
+        main {
+            animation: fadeIn 1.5s ease-in-out;
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+            text-align: center;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .contact-card h2 {
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #6a1b9a, #9c27b0);
+             -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 1.8rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 12px 0;
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        .contact-item i {
+            font-size: 1.3rem;
+            color: #6a1b9a;
+        }
+
+        .contact-item span {
+            margin-left: 10px;
+        }
+
+        .contact-links a {
+            color: #6a1b9a;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .contact-links a:hover {
+            color: #9c27b0;
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            background: linear-gradient(90deg, #6a1b9a, #9c27b0);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contact Me</h1>
+        <p>Let’s work together or just say hello!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="contact-card">
+            <h2>My Contact Information</h2>
+            <div class="contact-item"><i class="fas fa-phone-alt"></i> <span><strong>Phone:</strong> +91 9751598987</span></div>
+            <div class="contact-item"><i class="fas fa-envelope"></i> <span><strong>Email:</strong> melamathi015@gmail.com</span></div>
+            <div class="contact-item contact-links"><i class="fas fa-link"></i> 
+                <span><strong>Social:</strong> 
+                    <a href="https://www.linkedin.com/in/elamathimurugesan/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a> | 
+                    <a href="https://github.com/ElamathiMurugesan" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                </span>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Elamathi | Portfolio Website</p>
+    </footer>
+</body>
+</html>
